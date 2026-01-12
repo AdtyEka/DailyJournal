@@ -118,21 +118,30 @@ include "koneksi.php";
             <div id="carouselExample" class="carousel slide">
                 <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <img src="assets/images/gallery/17-Sumber-Gambar-Ilustrasi-Gratis-Untuk-Website-10.webp"
+                        <img src="assets/images/gallery/TypeScript Tutorial_ A Guide to Using the Programming Language.jpg"
                             class="d-block w-100" alt="...">
                     </div>
                     <div class="carousel-item">
-                        <img src="assets/images/gallery/17-Sumber-Gambar-Ilustrasi-Gratis-Untuk-Website-11.webp"
+                        <img src="assets/images/gallery/10 Programming Languages to learn and to scale your skills.jpg"
                             class="d-block w-100" alt="...">
                     </div>
                     <div class="carousel-item">
-                        <img src="assets/images/gallery/Gratisography.webp" class="d-block w-100" alt="...">
+                        <img src="assets/images/gallery/20241122101742-2024-11-22news101350.png" class="d-block w-100" alt="...">
                     </div>
                     <div class="carousel-item">
-                        <img src="assets/images/gallery/pixabay.webp" class="d-block w-100" alt="...">
+                        <img src="assets/images/gallery/Advanced PHP Project Training Institute in Vadodara.jpg" class="d-block w-100" alt="...">
                     </div>
                     <div class="carousel-item">
-                        <img src="assets/images/gallery/splitshire.webp" class="d-block w-100" alt="...">
+                        <img src="assets/images/gallery/Expert-Led C Programming Course in Rohini.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/images/gallery/Ruby Programming | Introduction | features - For Beginners.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/images/gallery/Top JavaScript Frameworks in 2024.jpg" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="assets/images/gallery/wallpaper Python - Notebook.jpg" class="d-block w-100" alt="...">
                     </div>
                 </div>
                 <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
