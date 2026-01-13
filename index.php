@@ -56,16 +56,16 @@ include "koneksi.php";
     </nav>
     <!-- nav end -->
     <!-- hero begin -->
-    <section id="hero" class="text-center p-5 bg-danger-subtle text-sm-start">
+    <section id="hero" class="text-center p-5 bg-primary-subtle text-sm-start">
         <div class="container">
             <div class="d-sm-flex flex-sm-row-reverse align-items-center">
-                <img src="assets/images/hero/banner.jpg" class="img-fluid" width="300">
-                <div>
+                <img src="assets/images/hero/hero_banner.jpg" class="img-fluid scroll-animate fade-in-right" width="300">
+                <div class="scroll-animate fade-in-left">
                     <h1 class="fw-bold display-4">
-                        Create Memories, Save Memories, Everyday
+                        Create Code, Build Solutions, Everyday
                     </h1>
                     <h4 class="lead display-6">
-                        Mencatat semua kegiatan sehari-hari yang ada tanpa terkecuali
+                        Mendokumentasikan semua proses dan kegiatan pemrograman secara rutin dan menyeluruh.
                     </h4>
                     <h6>
                         <span id="tanggal"></span>
@@ -79,7 +79,7 @@ include "koneksi.php";
 <!-- article begin -->
 <section id="article" class="text-center p-5">
   <div class="container">
-    <h1 class="fw-bold display-4 pb-3">article</h1>
+    <h1 class="fw-bold display-4 pb-3 scroll-animate fade-in-up">article</h1>
     <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
       <?php
       $sql = "SELECT * FROM article ORDER BY tanggal DESC";
@@ -87,7 +87,7 @@ include "koneksi.php";
 
       while($row = $hasil->fetch_assoc()){
       ?>
-        <div class="col">
+        <div class="col scroll-animate scale-up">
           <div class="card h-100">
             <!-- gambar article ditampilkan dari folder assets/images/article -->
             <img src="assets/images/article/<?= $row["gambar"]?>" class="card-img-top" alt="..." />
@@ -112,10 +112,10 @@ include "koneksi.php";
 </section>
 <!-- article end -->
     <!-- gallery begin -->
-    <section id="gallery" class="text-center p-5 bg-danger-subtle">
+    <section id="gallery" class="text-center p-5 bg-primary-subtle">
         <div class="container">
-            <h1 class="fw-bold display-4 pb-3">gallery</h1>
-            <div id="carouselExample" class="carousel slide">
+            <h1 class="fw-bold display-4 pb-3 scroll-animate fade-in-up">gallery</h1>
+            <div id="carouselExample" class="carousel slide scroll-animate scale-up">
                 <div class="carousel-inner">
                     <div class="carousel-item active">
                         <img src="assets/images/gallery/TypeScript Tutorial_ A Guide to Using the Programming Language.jpg"
@@ -161,11 +161,11 @@ include "koneksi.php";
     <!-- schedule start -->
     <section id="schedule" class="text-center p-5">
         <div class="container">
-            <h1 class="fw-bold display-5 pb-4">Jadwal Kuliah & Progress</h1>
+            <h1 class="fw-bold display-5 pb-4 scroll-animate fade-in-up">Jadwal Kuliah & Progress</h1>
             <div class="row row-cols-1 row-cols-md-3 g-4 align-items-stretch justify-content-center">
 
                 <!-- Senin -->
-                <div class="col">
+                <div class="col scroll-animate fade-in-up">
                     <div class="card h-100 border-0 shadow-sm">
                         <div class="card-header bg-primary text-white fw-bold d-flex justify-content-between">
                             <span>SENIN</span>
@@ -295,56 +295,260 @@ include "koneksi.php";
     </section>
     <!-- schedule end -->
     <!-- profile start -->
-    <section id="profile" class="text-center p-5 bg-danger-subtle">
+    <!-- profile start -->
+    <section id="profile" class="text-center p-5 bg-primary-subtle">
         <div class="container">
-            <h1 class="fw-bold display-4 pb-4">Profil Mahasiswa</h1>
+            <h1 class="fw-bold display-4 pb-5 text-dark scroll-animate fade-in-up">Profil Mahasiswa</h1>
 
-            <div class="d-flex flex-column flex-md-row align-items-center justify-content-center">
-                <!-- FOTO PROFIL -->
-                <div class="text-center mb-4 mb-md-0 me-md-5">
-                    <img src="assets/images/profile/profile.jpeg" class="rounded-circle shadow" width="200" height="250"
-                        alt="Foto Profil" />
-                </div>
+            <!-- Profile Carousel -->
+            <div id="profileCarousel" class="carousel slide scroll-animate scale-up" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- Slide 1: Aditya Eka Narayan -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-12 col-md-10">
+                                <div class="card border-0 shadow-sm bg-white rounded-4">
+                                    <div class="card-body p-5">
+                                        <div class="row align-items-center g-4">
+                                            <div class="col-12 col-md-4 text-center">
+                                                <div class="position-relative d-inline-block">
+                                                    <img src="assets/images/profile/profile.jpeg" alt="Profile Photo" class="rounded-circle shadow-sm mb-3" style="width: 200px; height: 200px; object-fit: cover;">
+                                                </div>
+                                                <div class="d-flex gap-3 justify-content-center mt-3">
+                                                    <a href="https://github.com/AdtyEka" target="_blank" class="text-dark fs-4 text-decoration-none"><i class="bi bi-github"></i></a>
+                                                    <a href="https://linkedin.com/in/aditya-eka-narayan" target="_blank" class="text-dark fs-4 text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                                    <a href="https://www.instagram.com/adtya.eka" target="_blank" class="text-dark fs-4 text-decoration-none"><i class="bi bi-instagram"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-8 text-start">
+                                                <div class="mb-4">
+                                                    <h2 class="fw-bold text-dark">Aditya Eka Narayan</h2>
+                                                    <p class="text-muted mb-2">Mahasiswa Teknik Informatika</p>
+                                                    <span class="badge bg-secondary text-white rounded-pill px-3 py-2">Anggota Tim</span>
+                                                </div>
+                                                <div class="row g-3">
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">NIM</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">A11.2024.15940</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Program Studi</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">Teknik Informatika</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Email</small>
+                                                            <h6 class="mb-0 fw-bold text-dark text-truncate">111202415940@mhs.dinus.ac.id</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Telepon</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">081575567314</h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
 
-                <!-- CARD PROFIL -->
-                <div class="card shadow-sm col-15 col-md-8">
-                    <div class="card-body text-start">
-                        <h5 class="fw-light mb-4 text-center text-md-center">
-                            Mahasiswa Teknik Informatika
-                        </h5>
-                        <table class="table table-striped mb-0">
-                            <tbody>
-                                <tr>
-                                    <th scope="row" class="col-4">Nama</th>
-                                    <td>Aditya Eka Narayan</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">NIM</th>
-                                    <td>A11.2024.15940</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Program Studi</th>
-                                    <td>Teknik Informatika</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Email</th>
-                                    <td>111202415940@mhs.dinus.ac.id</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Telepon</th>
-                                    <td>081575567314</td>
-                                </tr>
-                                <tr>
-                                    <th scope="row">Alamat</th>
-                                    <td>Kudus, Jawa Tengah</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                    <!-- Slide 2: Anggota Lain (Duplicate for demo) -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-12 col-md-10">
+                                <div class="card border-0 shadow-sm bg-white rounded-4">
+                                    <div class="card-body p-5">
+                                        <div class="row align-items-center g-4">
+                                            <div class="col-12 col-md-4 text-center">
+                                                <div class="position-relative d-inline-block">
+                                                    <img src="assets/images/profile/aisha.jpeg" alt="Profile Photo" class="rounded-circle shadow-sm mb-3" style="width: 200px; height: 200px; object-fit: cover;">
+                                                </div>
+                                                <div class="d-flex gap-3 justify-content-center mt-3">
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-github"></i></a>
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-instagram"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-8 text-start">
+                                                <div class="mb-4">
+                                                    <h2 class="fw-bold text-dark">Aisha Dwi Rahmawati</h2>
+                                                    <p class="text-muted mb-2">Mahasiswa Teknik Informatika</p>
+                                                    <span class="badge bg-secondary text-white rounded-pill px-3 py-2">Anggota Tim</span>
+                                                </div>
+                                                <div class="row g-3">
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">NIM</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">A11.2024.15559</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Program Studi</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">Teknik Informatika</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Email</small>
+                                                            <h6 class="mb-0 fw-bold text-dark text-truncate">111202415559@mhs.dinus.ac.id</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Telepon</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">6287879787157</h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Anggota Lain (Duplicate for demo) -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-12 col-md-10">
+                                <div class="card border-0 shadow-sm bg-white rounded-4">
+                                    <div class="card-body p-5">
+                                        <div class="row align-items-center g-4">
+                                            <div class="col-12 col-md-4 text-center">
+                                                <div class="position-relative d-inline-block">
+                                                    <img src="assets/images/profile/clara.jpeg" alt="Profile Photo" class="rounded-circle shadow-sm mb-3" style="width: 200px; height: 200px; object-fit: cover;">
+                                                </div>
+                                                <div class="d-flex gap-3 justify-content-center mt-3">
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-github"></i></a>
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-instagram"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-8 text-start">
+                                                <div class="mb-4">
+                                                    <h2 class="fw-bold text-dark">Clarista Felisya Wijaya</h2>
+                                                    <p class="text-muted mb-2">Mahasiswa Teknik Informatika</p>
+                                                    <span class="badge bg-secondary text-white rounded-pill px-3 py-2">Anggota Tim</span>
+                                                </div>
+                                                <div class="row g-3">
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">NIM</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">A11.2024.15557</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Program Studi</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">Teknik Informatika</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Email</small>
+                                                            <h6 class="mb-0 fw-bold text-dark text-truncate">111202415557@mhs.dinus.ac.id</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Telepon</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">‪6285291038464‬</h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3: Anggota Lain (Duplicate for demo) -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-12 col-md-10">
+                                <div class="card border-0 shadow-sm bg-white rounded-4">
+                                    <div class="card-body p-5">
+                                        <div class="row align-items-center g-4">
+                                            <div class="col-12 col-md-4 text-center">
+                                                <div class="position-relative d-inline-block">
+                                                    <img src="assets/images/profile/radit.jpeg" alt="Profile Photo" class="rounded-circle shadow-sm mb-3" style="width: 200px; height: 200px; object-fit: cover;">
+                                                </div>
+                                                <div class="d-flex gap-3 justify-content-center mt-3">
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-github"></i></a>
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                                    <a href="#" class="text-dark fs-4 text-decoration-none"><i class="bi bi-instagram"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-8 text-start">
+                                                <div class="mb-4">
+                                                    <h2 class="fw-bold text-dark">Moch Raditya Revanto</h2>
+                                                    <p class="text-muted mb-2">Mahasiswa Teknik Informatika</p>
+                                                    <span class="badge bg-secondary text-white rounded-pill px-3 py-2">Anggota Tim</span>
+                                                </div>
+                                                <div class="row g-3">
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">NIM</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">A11.2024.15641</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Program Studi</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">Teknik Informatika</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Email</small>
+                                                            <h6 class="mb-0 fw-bold text-dark text-truncate">111202415641@mhs.dinus.ac.id</h6>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-sm-6">
+                                                        <div class="p-3 border rounded bg-white">
+                                                            <small class="text-muted d-block mb-1">Telepon</small>
+                                                            <h6 class="mb-0 fw-bold text-dark">082328277993</h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
+
+                <!-- Custom Navigation Buttons -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#profileCarousel" data-bs-slide="prev" style="left: 0px; width: auto; opacity: 1;">
+                    <span class="bg-secondary rounded-circle d-flex align-items-center justify-content-center shadow" style="width: 50px; height: 50px;">
+                        <i class="bi bi-arrow-left fs-4 text-white"></i>
+                    </span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#profileCarousel" data-bs-slide="next" style="right: 0px; width: auto; opacity: 1;">
+                    <span class="bg-secondary rounded-circle d-flex align-items-center justify-content-center shadow" style="width: 50px; height: 50px;">
+                        <i class="bi bi-arrow-right fs-4 text-white"></i>
+                    </span>
+                    <span class="visually-hidden">Next</span>
+                </button>
             </div>
         </div>
     </section>
+    <!-- profile end -->
     <!-- profile end -->
     <!-- footer begin -->
     <footer class="text-center p-5">
@@ -355,7 +559,7 @@ include "koneksi.php";
             <a href="https://wa.me/+6281575567314"><i class="bi bi-whatsapp h-2 p-2 text-dark"></i></a>
         </div>
         <div>
-            Aditya Eka Narayan @2025
+            teamworkUG2@2025
         </div>
     </footer>
     <!-- footer end -->
@@ -448,54 +652,70 @@ include "koneksi.php";
         document.getElementById("DarkButton").onclick = () => {
             document.body.classList.add("bg-dark");
 
+            // Update profile section for dark mode
             const sections = ["hero", "gallery", "profile"];
             sections.forEach(id => {
                 const section = document.getElementById(id);
-                section.classList.replace("bg-danger-subtle", "bg-secondary");
-                section.classList.add("text-white");
+                if (section) {
+                    section.classList.replace("bg-primary-subtle", "bg-secondary");
+                    section.classList.add("text-white");
+                    section.style.background = ""; // Clear any inline styles
+                }
             });
 
             const sectionss = ["article", "schedule"];
             sectionss.forEach(id => {
                 const section = document.getElementById(id);
-                section.classList.add("text-white");
-                section.querySelectorAll(".card").forEach(card =>
-                    card.classList.add("bg-secondary", "text-white")
-                );
+                if (section) {
+                    section.classList.add("text-white");
+                    section.querySelectorAll(".card").forEach(card =>
+                        card.classList.add("bg-secondary", "text-white")
+                    );
+                }
             });
 
             const footer = document.querySelector("footer");
-            footer.classList.add("text-white");
-            footer.querySelectorAll("i").forEach(icon =>
-                icon.classList.replace("text-dark", "text-white")
-            );
+            if (footer) {
+                footer.classList.add("text-white");
+                footer.querySelectorAll("i").forEach(icon =>
+                    icon.classList.replace("text-dark", "text-white")
+                );
+            }
         };
 
 
         document.getElementById("lightButton").onclick = () => {
             document.body.classList.remove("bg-dark");
 
+            // Restore profile section to light mode
             const sections = ["hero", "gallery", "profile"];
             sections.forEach(id => {
                 const section = document.getElementById(id);
-                section.classList.replace("bg-secondary", "bg-danger-subtle");
-                section.classList.remove("text-white");
+                if (section) {
+                    section.classList.replace("bg-secondary", "bg-primary-subtle");
+                    section.classList.remove("text-white");
+                    section.style.background = ""; // Clear any inline styles
+                }
             });
 
             const sectionss = ["article", "schedule"];
             sectionss.forEach(id => {
                 const section = document.getElementById(id);
-                section.classList.remove("text-white");
-                section.querySelectorAll(".card").forEach(card =>
-                    card.classList.remove("bg-secondary", "text-white")
-                );
+                if (section) {
+                    section.classList.remove("text-white");
+                    section.querySelectorAll(".card").forEach(card =>
+                        card.classList.remove("bg-secondary", "text-white")
+                    );
+                }
             });
 
             const footer = document.querySelector("footer");
-            footer.classList.remove("text-white");
-            footer.querySelectorAll("i").forEach(icon =>
-                icon.classList.replace("text-white", "text-dark")
-            );
+            if (footer) {
+                footer.classList.remove("text-white");
+                footer.querySelectorAll("i").forEach(icon =>
+                    icon.classList.replace("text-white", "text-dark")
+                );
+            }
         };
 
         // ========================================
@@ -808,6 +1028,33 @@ include "koneksi.php";
             };
             return text.replace(/[&<>"']/g, function(m) { return map[m]; });
         }
+
+        // ========================================
+        // SCROLL-TRIGGERED ANIMATIONS
+        // ========================================
+        
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.15,  // Trigger when 15% of element is visible
+            rootMargin: '0px 0px -50px 0px'  // Trigger slightly before element enters viewport
+        };
+
+        const animationObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    // Optional: unobserve after animation to improve performance
+                    // animationObserver.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all elements with scroll-animate class
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.scroll-animate');
+            animatedElements.forEach(el => animationObserver.observe(el));
+        });
+    
     </script>
 </body>
 </html>
