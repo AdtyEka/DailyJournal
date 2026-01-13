@@ -193,6 +193,7 @@ include "koneksi.php";
 
                 <!-- Selasa -->
                 <div class="col">
+                    <div class="col scroll-animate fade-in-up">
                     <div class="card h-100 border-0 shadow-sm">
                         <div class="card-header bg-success text-white fw-bold d-flex justify-content-between">
                             <span>SELASA</span>
@@ -216,10 +217,12 @@ include "koneksi.php";
                             </p>
                         </div>
                     </div>
+                    </div>  
                 </div>
 
                 <!-- Rabu -->
                 <div class="col">
+                    <div class="col scroll-animate fade-in-up">
                     <div class="card h-100 border-0 shadow-sm">
                         <div class="card-header bg-danger text-white fw-bold d-flex justify-content-between">
                             <span>RABU</span>
@@ -243,10 +246,12 @@ include "koneksi.php";
                             </p>
                         </div>
                     </div>
+                    </div>
                 </div>
 
                 <!-- Kamis -->
                 <div class="col">
+                    <div class="col scroll-animate fade-in-up">
                     <div class="card h-100 border-0 shadow-sm">
                         <div class="card-header bg-warning text-dark fw-bold d-flex justify-content-between">
                             <span>KAMIS</span>
@@ -262,10 +267,12 @@ include "koneksi.php";
                             </p>
                         </div>
                     </div>
+                    </div>
                 </div>
 
                 <!-- Jumat -->
                 <div class="col">
+                    <div class="col scroll-animate fade-in-up">
                     <div class="card h-100 border-0 shadow-sm">
                         <div class="card-header bg-info text-white fw-bold d-flex justify-content-between">
                             <span>JUMAT</span>
@@ -288,6 +295,7 @@ include "koneksi.php";
                                 Kulino
                             </p>
                         </div>
+                    </div>
                     </div>
                 </div>
             </div>
